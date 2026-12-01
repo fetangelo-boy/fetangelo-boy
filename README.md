@@ -32,7 +32,9 @@
 | 📱 RTrader App — MVP приложения для клуба | [rtrader-app-mvp](https://github.com/fetangelo-boy/rtrader-app-mvp) |
 | 🌐 Сайт-визитка: груминг и хендлинг | [setter-landing](https://github.com/fetangelo-boy/setter-landing) |
 | 🟣 RTrader — трейдинговый портал | [rtrader-site](https://github.com/fetangelo-boy/rtrader-site) |
-| 🏢 Loskcar + Колоннада — сайт-визитка и квиз-лид-магнит | [kolonnada-quiz](https://github.com/fetangelo-boy/kolonnada-quiz) |
+| 🚗 Loskcar — сайт-визитка детейлинга с ИИ-помощником | [loskcar-site](https://github.com/fetangelo-boy/loskcar-site) |
+| 🏢 Колоннада — квиз-лид-магнит для коммерческой недвижимости | [kolonnada-quiz](https://github.com/fetangelo-boy/kolonnada-quiz) |
+
 
 ---
 
@@ -110,7 +112,23 @@
 
 ---
 
-### 🏢 Loskcar + Колоннада — сайт-визитка и квиз-лид-магнит
+### 🚗 Loskcar — сайт-визитка детейлинга с ИИ-помощником
+
+**Задача:** перевести записи из телефонных в онлайн: клиент сам выбирает услугу и оставляет заявку в два клика.
+
+**Что сделано:** первый экран языком клиента («Вернём автомобилю вид как из салона»), услуги и цены, линейка работ, отзывы, карта проезда, форма записи с маской телефона и серверной валидацией. Встроенный ИИ-помощник консультирует по услугам прямо на странице.
+
+- Приём заявок: PHP (CSV с защитой от Excel-формул) или Netlify Forms.
+- Заявки закрыты от посторонних: `data/` с `Require all denied`, в коде нет аналитики и сторонних скриптов.
+- Опциональный компаньон к сайту — [трекер задач](https://github.com/fetangelo-boy/loskcar_tracker).
+
+**Стек:** `JavaScript (vanilla)` · `PHP 7.4+` · `Netlify Forms`
+
+🔗 [Репозиторий](https://github.com/fetangelo-boy/loskcar-site) · [Живой сайт](https://www.traders-reflections.ru/loskcar/)
+
+---
+
+### 🏢 Колоннада — квиз-лид-магнит для коммерческой недвижимости
 
 Один репозиторий — два продакшен-проекта на одном сервере: сайт-визитка детейлинг-студии **Loskcar** (Москва) и **квиз-лид-магнит** для коммерческого этажа ЖК «Колоннада» (Анапа).
 
